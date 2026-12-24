@@ -72,10 +72,6 @@ export const metadata = {
   alternates: {
     canonical: "https://spicylon.com",
   },
-  icons: {
-    icon: "/favicon-mark.png",
-    apple: "/logo.png",
-  },
 };
 
 export default async function RootLayout({
